@@ -6,3 +6,11 @@ benchmarks:
       users: "data/users.csv"
     thresholds:
       max_time_increase: 10%
+
+  - name: "orders_report_benchmark"
+    query: "queries/orders_report.sql"
+    tables:
+      users: "data/users.csv"
+      orders: "data/orders.csv"
+    thresholds:
+      max_time_increase: 5%
