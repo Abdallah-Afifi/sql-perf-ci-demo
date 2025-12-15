@@ -1,1 +1,1 @@
-SELECT count(*) as total_users FROM users; -- fresh start
+SELECT count(*) as total_users FROM users; -- retry 4
