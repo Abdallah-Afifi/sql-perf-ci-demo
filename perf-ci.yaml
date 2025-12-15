@@ -1,0 +1,8 @@
+version: 1
+benchmarks:
+  - name: "count_users_benchmark"
+    query: "queries/count_users.sql"
+    tables:
+      users: "data/users.csv"
+    thresholds:
+      max_time_increase: 10%

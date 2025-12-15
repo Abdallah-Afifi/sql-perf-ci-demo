@@ -1,0 +1,6 @@
+id,name,email,signup_date
+1,Alice,alice@example.com,2023-01-01
+2,Bob,bob@example.com,2023-01-02
+3,Charlie,charlie@example.com,2023-01-03
+4,David,david@example.com,2023-01-04
+5,Eve,eve@example.com,2023-01-05
