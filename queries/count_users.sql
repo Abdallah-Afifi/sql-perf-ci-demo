@@ -1,1 +1,1 @@
-SELECT count(*) as total_users FROM users; -- test run
+SELECT count(*) as total_users FROM users; -- test run 2
